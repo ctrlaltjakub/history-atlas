@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-21T12:47:58.532038+00:00",
+  "generatedAt": "2026-11-28T15:34:27.124097+00:00",
   "coverage": {
-    "feedEpisodes": 742,
-    "pocketCastsDirect": 742,
+    "feedEpisodes": 744,
+    "pocketCastsDirect": 744,
     "spotifyDirect": 742,
     "appleDirect": 209,
-    "appleSearch": 533,
-    "youtubeSearch": 742
+    "appleSearch": 535,
+    "youtubeSearch": 744
   },
   "sources": {
     "pocketCasts": "https://podcast-api.pocketcasts.com/mobile/show_notes/full/c507d410-fd89-0138-4167-0acc26574db2",
@@ -24,9 +24,48 @@
   ],
   "unmatched": {
     "pocketCasts": [],
-    "spotify": []
+    "spotify": [
+      "726. The Death of Captain Cook: Massacre on the Beach (Part 2)",
+      "725. The Death of Captain Cook: At World’s End (Part 1)"
+    ]
   },
   "episodes": [
+    {
+      "guid": "38ffadac-e8e1-11f1-a448-af57e857471c",
+      "title": "726. The Death of Captain Cook: Massacre on the Beach (Part 2)",
+      "pocketCasts": "https://pca.st/episode/c67718aa-9035-4d68-baa7-ca4e5a7747bf",
+      "pocketCastsKind": "episode",
+      "spotify": "https://open.spotify.com/search/The%20Rest%20Is%20History%20The%20Death%20of%20Captain%20Cook%3A%20Massacre%20on%20the%20Beach%20%28Part%202%29",
+      "spotifyKind": "search",
+      "applePodcasts": "https://podcasts.apple.com/us/podcast/the-death-of-captain-cook-massacre-on-the-beach-part-2/id1537788786?i=1000802944463&uo=4",
+      "applePodcastsKind": "episode",
+      "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20The%20Death%20of%20Captain%20Cook%3A%20Massacre%20on%20the%20Beach%20%28Part%202%29",
+      "youtubeKind": "search",
+      "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT2770007115.mp3",
+      "matchEvidence": {
+        "pocketCasts": "exact audio enclosure URL",
+        "spotify": null,
+        "applePodcasts": "exact audio enclosure URL"
+      }
+    },
+    {
+      "guid": "f445cc94-e419-11f1-9e65-17e815e045f8",
+      "title": "725. The Death of Captain Cook: At World’s End (Part 1)",
+      "pocketCasts": "https://pca.st/episode/923fdd1c-0a08-43c5-aad8-0ee708acaa72",
+      "pocketCastsKind": "episode",
+      "spotify": "https://open.spotify.com/search/The%20Rest%20Is%20History%20The%20Death%20of%20Captain%20Cook%3A%20At%20World%E2%80%99s%20End%20%28Part%201%29",
+      "spotifyKind": "search",
+      "applePodcasts": "https://podcasts.apple.com/us/podcast/the-death-of-captain-cook-at-worlds-end-part-1/id1537788786?i=1000802943916&uo=4",
+      "applePodcastsKind": "episode",
+      "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20The%20Death%20of%20Captain%20Cook%3A%20At%20World%E2%80%99s%20End%20%28Part%201%29",
+      "youtubeKind": "search",
+      "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT6692579488.mp3",
+      "matchEvidence": {
+        "pocketCasts": "exact audio enclosure URL",
+        "spotify": null,
+        "applePodcasts": "exact audio enclosure URL"
+      }
+    },
     {
       "guid": "393487d2-e375-11f1-bcbd-cbede38bcaf5",
       "title": "724. The Charge of the Light Brigade: Into The Valley of Death (Part 4)",
@@ -3454,15 +3493,15 @@
       "pocketCastsKind": "episode",
       "spotify": "https://open.spotify.com/episode/7nS91wdykyuiuDlyPwG8zP?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=4660919b-724e-4328-8e74-7407931d33ee",
       "spotifyKind": "episode",
-      "applePodcasts": "https://podcasts.apple.com/us/podcast/horror-in-the-congo-the-crimes-of-empire-part-2/id1537788786?i=1000686713491&uo=4",
-      "applePodcastsKind": "episode",
+      "applePodcasts": "https://podcasts.apple.com/us/search?term=The%20Rest%20Is%20History%20Horror%20in%20the%20Congo%3A%20The%20Crimes%20of%20Empire%20%28Part%202%29",
+      "applePodcastsKind": "search",
       "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20Horror%20in%20the%20Congo%3A%20The%20Crimes%20of%20Empire%20%28Part%202%29",
       "youtubeKind": "search",
       "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT5467841243.mp3?updated=1740400440",
       "matchEvidence": {
         "pocketCasts": "exact audio enclosure URL",
         "spotify": "unique normalized title in official Goalhanger show catalogue",
-        "applePodcasts": "exact audio enclosure URL"
+        "applePodcasts": null
       }
     },
     {
@@ -3472,15 +3511,15 @@
       "pocketCastsKind": "episode",
       "spotify": "https://open.spotify.com/episode/16QrfbTU5ayoTvHtqlgHA7?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=4660919b-724e-4328-8e74-7407931d33ee",
       "spotifyKind": "episode",
-      "applePodcasts": "https://podcasts.apple.com/us/podcast/horror-in-the-congo-the-nightmare-begins-part-1/id1537788786?i=1000686713021&uo=4",
-      "applePodcastsKind": "episode",
+      "applePodcasts": "https://podcasts.apple.com/us/search?term=The%20Rest%20Is%20History%20Horror%20in%20the%20Congo%3A%20The%20Nightmare%20Begins%20%20%28Part%201%29",
+      "applePodcastsKind": "search",
       "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20Horror%20in%20the%20Congo%3A%20The%20Nightmare%20Begins%20%20%28Part%201%29",
       "youtubeKind": "search",
       "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT1431012085.mp3?updated=1738860407",
       "matchEvidence": {
         "pocketCasts": "exact audio enclosure URL",
         "spotify": "unique normalized title in official Goalhanger show catalogue",
-        "applePodcasts": "exact audio enclosure URL"
+        "applePodcasts": null
       }
     },
     {
