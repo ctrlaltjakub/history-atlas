@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-10-30",
+  "reviewedAt": "2026-12-04",
   "basis": "Screened the 272 previously dated series/standalone entries by title, release membership and existing reviewed ranges. Checked the saved publisher descriptions for broad and cross-era candidates. Exclusions are explicit decisions, never title-keyword heuristics. Existing individual ranges remain in episode details for reference.",
   "criteria": [
     "Keep a bounded historical narrative even when it spans multiple centuries or decades; show its full reviewed range.",
@@ -95,6 +95,12 @@
     "london": {
       "category": "Countries & places",
       "note": "This collection surveys London through Roman, medieval and modern places, people and stories. It has no single historical focal year, so the full series belongs off the timeline; its episodes retain useful reference dates and map locations."
+    },
+    "age-of-extinction": {
+      "title": "Age of Extinction",
+      "category": "Cross-era collections",
+      "note": "The mammoth and dodo episodes trace separate extinctions across very different periods, from the Ice Age to early modern Mauritius. Later discoveries and scientific debates connect their themes without giving the series a shared historical year.",
+      "sourceUrl": "https://therestishistory.com/series/age-of-extinction"
     }
   },
   "episodes": {

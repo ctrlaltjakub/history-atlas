@@ -1742,6 +1742,26 @@
       ],
       "sourceUrl": "https://feeds.megaphone.fm/GLT4787413333",
       "note": "Publisher RSS explicitly labels these consecutive releases as Parts 1–4 of The Charge of the Light Brigade. Reviewed 21 November 2026."
+    },
+    {
+      "id": "the-death-of-captain-cook",
+      "title": "The Death of Captain Cook",
+      "episodeIds": [
+        "f445cc94-e419-11f1-9e65-17e815e045f8",
+        "38ffadac-e8e1-11f1-a448-af57e857471c"
+      ],
+      "sourceUrl": "https://therestishistory.com/series/the-death-of-captain-cook",
+      "note": "The publisher lists both parts as a separate release series from the earlier Captain Cook series. Public-feed release order checked 4 December 2026."
+    },
+    {
+      "id": "age-of-extinction",
+      "title": "Age of Extinction",
+      "episodeIds": [
+        "32080d4c-ea5c-11f1-b02a-fbf6c53dcc60",
+        "eef9894c-ecde-11f1-833f-1358ad5ef953"
+      ],
+      "sourceUrl": "https://therestishistory.com/series/age-of-extinction",
+      "note": "The publisher lists the mammoth and dodo episodes together as Parts 1 and 2. Public-feed release order checked 4 December 2026."
     }
   ]
 }

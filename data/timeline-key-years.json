@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-11-21",
+  "reviewedAt": "2026-12-04",
   "method": "Explicit editorial choices for every release series and standalone episode in the public-feed snapshot. Read the publisher summaries and existing reviewed coverage, then choose the start of the central conflict or phase, a defining moment of public influence or a focal event/work. Early-life arcs stay in their own period. Broad continuous subjects may use an explicitly explained representative milestone; no arithmetic midpoint is used. Mythic, unrelated cross-era and broad place collections without a defensible single focal year remain off the timeline. The year is a browsing position, not the full duration.",
   "evidenceFiles": [
     "data/base-episodes.json",
@@ -3526,6 +3526,31 @@
         "https://feeds.megaphone.fm/GLT4787413333",
         "https://www.nam.ac.uk/explore/crimean-war",
         "https://www.nam.ac.uk/explore/battle-balaklava"
+      ]
+    },
+    "series:the-death-of-captain-cook": {
+      "title": "The Death of Captain Cook",
+      "year": 1779,
+      "approximate": false,
+      "rule": "episode-focus",
+      "reason": "Cook’s death at Kealakekua Bay on 14 February 1779 is the event that frames the two-part story. His earlier voyages explain how he came to Hawaiʻi.",
+      "sources": [
+        "https://therestishistory.com/series/the-death-of-captain-cook",
+        "https://www.rmg.co.uk/stories/maritime-history/captain-james-cook-timeline",
+        "https://www.nps.gov/places/cook-landing-site.htm"
+      ]
+    },
+    "series:age-of-extinction": {
+      "title": "Age of Extinction",
+      "year": null,
+      "approximate": false,
+      "rule": "off-timeline",
+      "reason": "The mammoth and dodo episodes trace separate extinctions across very different periods, from the Ice Age to early modern Mauritius. Later discoveries and scientific debates connect their themes without giving the series a shared historical year.",
+      "sources": [
+        "https://therestishistory.com/series/age-of-extinction",
+        "https://www.si.edu/collections/snapshot/berezovka-woolly-mammoth-flesh-jar",
+        "https://www.nature.com/articles/362337a0",
+        "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html"
       ]
     }
   }

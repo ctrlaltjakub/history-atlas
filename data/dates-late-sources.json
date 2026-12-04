@@ -1,5 +1,5 @@
 {
-  "scope": "Numbered episodes 351–724, with new releases reviewed through 21 November 2026.",
+  "scope": "Numbered episodes 351–728, with new releases reviewed through 4 December 2026.",
   "method": "Read each episode title and its available RSS description. Use the historical subject's event date, life dates or a bounded narrative period, never the release date. Official archive summaries supplement missing descriptions for the newer episodes. The c. prefix marks deliberately approximate coverage. A single region denotes the central historical setting, while transregional journeys use Across the world. Mythic events and all-era conversations remain off the timeline.",
   "sourceFiles": ["research-late.json", "official-episodes.json"],
   "externalChecks": [
@@ -16,7 +16,14 @@
     {"episodes": [582], "url": "https://www.cambridge.org/core/books/abs/art-faith-and-place-in-east-anglia/medieval-jews-of-norwich-and-their-legacy/0555514C94B49482420716E18F25B5B1", "purpose": "William of Norwich's death in 1144; the blood-libel accusation is identified as false in the metadata."},
     {"episodes": [719, 720], "url": "https://guides.loc.gov/hungarian-newspapers/1956", "purpose": "Hungarian uprising begins 23 October 1956; Soviet intervention and continued fighting in November."},
     {"episodes": [721, 722, 723, 724], "url": "https://www.nam.ac.uk/explore/crimean-war", "purpose": "British campaign of 1854, Silistria, Alma and the approach to Sevastopol; distinguish the wider 1853 outbreak from the phase covered."},
-    {"episodes": [724], "url": "https://www.nam.ac.uk/explore/battle-balaklava", "purpose": "Balaklava and the Charge of the Light Brigade on 25 October 1854."}
+    {"episodes": [724], "url": "https://www.nam.ac.uk/explore/battle-balaklava", "purpose": "Balaklava and the Charge of the Light Brigade on 25 October 1854."},
+    {"episodes": [725, 726], "url": "https://www.rmg.co.uk/stories/maritime-history/captain-james-cook-timeline", "purpose": "Second voyage starts in 1772; Cook is killed in Hawaiʻi in 1779."},
+    {"episodes": [725], "url": "https://teara.govt.nz/en/european-discovery-of-new-zealand/page-5", "purpose": "Cook’s second voyage charted Tamatea / Dusky Sound in 1773."},
+    {"episodes": [726], "url": "https://www.nps.gov/places/cook-landing-site.htm", "purpose": "Kealakekua Bay and the events of February 1779."},
+    {"episodes": [727], "url": "https://www.si.edu/collections/snapshot/berezovka-woolly-mammoth-flesh-jar", "purpose": "Pfizenmayer and the 1901 Berezovka mammoth excavation."},
+    {"episodes": [727], "url": "https://www.r-arcticnet.sr.unh.edu/Points/P5902.html", "purpose": "Representative river location, not the exact excavation site."},
+    {"episodes": [727], "url": "https://www.nature.com/articles/362337a0", "purpose": "Radiocarbon dates for mammoth survival on Wrangel Island, long after the end of the last Ice Age."},
+    {"episodes": [728], "url": "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html", "purpose": "Mauritius was the dodo’s native range; accounts begin in 1598 and the exact extinction date is uncertain."}
   ],
   "cautions": [
     "These are editorial subject ranges based on catalogue material, not a transcript-level audit of every date mentioned.",

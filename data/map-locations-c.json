@@ -1760,5 +1760,37 @@
     ],
     "label": "Balaklava, Crimea",
     "note": "Approximate area of the Battle of Balaklava and the Light Brigade’s charge on 25 October 1854, north of the harbour."
+  },
+  "f445cc94-e419-11f1-9e65-17e815e045f8": {
+    "coordinates": [
+      166.69,
+      -45.78
+    ],
+    "label": "Tamatea / Dusky Sound, New Zealand",
+    "note": "A representative stop on Cook’s second voyage, when Resolution anchored at Pickersgill Harbour in 1773. The episode covers travel across the Pacific and beyond."
+  },
+  "38ffadac-e8e1-11f1-a448-af57e857471c": {
+    "coordinates": [
+      -155.93,
+      19.48
+    ],
+    "label": "Kealakekua Bay, Hawaiʻi",
+    "note": "Approximate bay location for the encounter that ended in Cook’s death on 14 February 1779."
+  },
+  "32080d4c-ea5c-11f1-b02a-fbf6c53dcc60": {
+    "coordinates": [
+      156.58,
+      67.13
+    ],
+    "label": "Berezovka River area, northeastern Siberia",
+    "note": "A representative point on the river discussed in the 1901 mammoth recovery. The precise excavation site is uncertain, and the episode covers a much wider mammoth range."
+  },
+  "eef9894c-ecde-11f1-833f-1358ad5ef953": {
+    "coordinates": [
+      57.55,
+      -20.27
+    ],
+    "label": "Mauritius",
+    "note": "An island-level marker for the dodo’s known native habitat. The episode also covers how the extinct bird was understood in Victorian Britain."
   }
 }

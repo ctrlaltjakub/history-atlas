@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T15:34:27.124097+00:00",
+  "generatedAt": "2026-12-04T16:00:47.773343+00:00",
   "coverage": {
-    "feedEpisodes": 744,
-    "pocketCastsDirect": 744,
-    "spotifyDirect": 742,
-    "appleDirect": 209,
-    "appleSearch": 535,
-    "youtubeSearch": 744
+    "feedEpisodes": 746,
+    "pocketCastsDirect": 746,
+    "spotifyDirect": 746,
+    "appleDirect": 208,
+    "appleSearch": 538,
+    "youtubeSearch": 746
   },
   "sources": {
     "pocketCasts": "https://podcast-api.pocketcasts.com/mobile/show_notes/full/c507d410-fd89-0138-4167-0acc26574db2",
@@ -24,19 +24,52 @@
   ],
   "unmatched": {
     "pocketCasts": [],
-    "spotify": [
-      "726. The Death of Captain Cook: Massacre on the Beach (Part 2)",
-      "725. The Death of Captain Cook: At World’s End (Part 1)"
-    ]
+    "spotify": []
   },
   "episodes": [
+    {
+      "guid": "eef9894c-ecde-11f1-833f-1358ad5ef953",
+      "title": "728. Age of Extinction: The Strangest Creature of All Time (Part 2)",
+      "pocketCasts": "https://pca.st/episode/8c0547fa-af41-46ce-bf47-61d9c32aecf4",
+      "pocketCastsKind": "episode",
+      "spotify": "https://open.spotify.com/episode/53lrbW0KWlJ2e0pa1cyV75?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=f4477700-8018-4c42-ba9c-a450df01bce8",
+      "spotifyKind": "episode",
+      "applePodcasts": "https://podcasts.apple.com/us/podcast/age-of-extinction-the-strangest-creature-of-all-time-part-2/id1537788786?i=1000804383091&uo=4",
+      "applePodcastsKind": "episode",
+      "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20Age%20of%20Extinction%3A%20The%20Strangest%20Creature%20of%20All%20Time%20%28Part%202%29",
+      "youtubeKind": "search",
+      "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT3945549370.mp3",
+      "matchEvidence": {
+        "pocketCasts": "exact audio enclosure URL",
+        "spotify": "unique normalized title in official Goalhanger show catalogue",
+        "applePodcasts": "exact audio enclosure URL"
+      }
+    },
+    {
+      "guid": "32080d4c-ea5c-11f1-b02a-fbf6c53dcc60",
+      "title": "727. Age of Extinction: The Last Beast of the Ice Age (Part 1)",
+      "pocketCasts": "https://pca.st/episode/ea8461a6-9a55-48ea-bdb1-f9b6c928c76b",
+      "pocketCastsKind": "episode",
+      "spotify": "https://open.spotify.com/episode/7t6WZFpFg5BdyfAofucWK6?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=f4477700-8018-4c42-ba9c-a450df01bce8",
+      "spotifyKind": "episode",
+      "applePodcasts": "https://podcasts.apple.com/us/podcast/age-of-extinction-the-last-beast-of-the-ice-age-part-1/id1537788786?i=1000804382320&uo=4",
+      "applePodcastsKind": "episode",
+      "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20Age%20of%20Extinction%3A%20The%20Last%20Beast%20of%20the%20Ice%20Age%20%28Part%201%29",
+      "youtubeKind": "search",
+      "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT1518892138.mp3",
+      "matchEvidence": {
+        "pocketCasts": "exact audio enclosure URL",
+        "spotify": "unique normalized title in official Goalhanger show catalogue",
+        "applePodcasts": "exact audio enclosure URL"
+      }
+    },
     {
       "guid": "38ffadac-e8e1-11f1-a448-af57e857471c",
       "title": "726. The Death of Captain Cook: Massacre on the Beach (Part 2)",
       "pocketCasts": "https://pca.st/episode/c67718aa-9035-4d68-baa7-ca4e5a7747bf",
       "pocketCastsKind": "episode",
-      "spotify": "https://open.spotify.com/search/The%20Rest%20Is%20History%20The%20Death%20of%20Captain%20Cook%3A%20Massacre%20on%20the%20Beach%20%28Part%202%29",
-      "spotifyKind": "search",
+      "spotify": "https://open.spotify.com/episode/1jGwqptVQMziYnGje6oVfW?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=f4477700-8018-4c42-ba9c-a450df01bce8",
+      "spotifyKind": "episode",
       "applePodcasts": "https://podcasts.apple.com/us/podcast/the-death-of-captain-cook-massacre-on-the-beach-part-2/id1537788786?i=1000802944463&uo=4",
       "applePodcastsKind": "episode",
       "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20The%20Death%20of%20Captain%20Cook%3A%20Massacre%20on%20the%20Beach%20%28Part%202%29",
@@ -44,7 +77,7 @@
       "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT2770007115.mp3",
       "matchEvidence": {
         "pocketCasts": "exact audio enclosure URL",
-        "spotify": null,
+        "spotify": "unique normalized title in official Goalhanger show catalogue",
         "applePodcasts": "exact audio enclosure URL"
       }
     },
@@ -53,8 +86,8 @@
       "title": "725. The Death of Captain Cook: At World’s End (Part 1)",
       "pocketCasts": "https://pca.st/episode/923fdd1c-0a08-43c5-aad8-0ee708acaa72",
       "pocketCastsKind": "episode",
-      "spotify": "https://open.spotify.com/search/The%20Rest%20Is%20History%20The%20Death%20of%20Captain%20Cook%3A%20At%20World%E2%80%99s%20End%20%28Part%201%29",
-      "spotifyKind": "search",
+      "spotify": "https://open.spotify.com/episode/2n5EHJ4ssLYDAMy45vgqL6?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=f4477700-8018-4c42-ba9c-a450df01bce8",
+      "spotifyKind": "episode",
       "applePodcasts": "https://podcasts.apple.com/us/podcast/the-death-of-captain-cook-at-worlds-end-part-1/id1537788786?i=1000802943916&uo=4",
       "applePodcastsKind": "episode",
       "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20The%20Death%20of%20Captain%20Cook%3A%20At%20World%E2%80%99s%20End%20%28Part%201%29",
@@ -62,7 +95,7 @@
       "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT6692579488.mp3",
       "matchEvidence": {
         "pocketCasts": "exact audio enclosure URL",
-        "spotify": null,
+        "spotify": "unique normalized title in official Goalhanger show catalogue",
         "applePodcasts": "exact audio enclosure URL"
       }
     },
@@ -3439,15 +3472,15 @@
       "pocketCastsKind": "episode",
       "spotify": "https://open.spotify.com/episode/2TGbnjgtUsCoyywv70Xj3c?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=4660919b-724e-4328-8e74-7407931d33ee",
       "spotifyKind": "episode",
-      "applePodcasts": "https://podcasts.apple.com/us/podcast/elizabeth-is-sorcerer-angels-and-demons-in/id1537788786?i=1000694676087&uo=4",
-      "applePodcastsKind": "episode",
+      "applePodcasts": "https://podcasts.apple.com/us/search?term=The%20Rest%20Is%20History%20Elizabeth%20I%E2%80%99s%20Sorcerer%3A%20Angels%20and%20Demons%20in%20Renaissance%20Europe",
+      "applePodcastsKind": "search",
       "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20Elizabeth%20I%E2%80%99s%20Sorcerer%3A%20Angels%20and%20Demons%20in%20Renaissance%20Europe",
       "youtubeKind": "search",
       "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT4512754016.mp3?updated=1740334108",
       "matchEvidence": {
         "pocketCasts": "exact audio enclosure URL",
         "spotify": "unique normalized title in official Goalhanger show catalogue",
-        "applePodcasts": "exact audio enclosure URL"
+        "applePodcasts": null
       }
     },
     {
@@ -3457,15 +3490,15 @@
       "pocketCastsKind": "episode",
       "spotify": "https://open.spotify.com/episode/5Zcx1uN5hLkEzkA4ZmPx22?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=4660919b-724e-4328-8e74-7407931d33ee",
       "spotifyKind": "episode",
-      "applePodcasts": "https://podcasts.apple.com/us/podcast/heart-of-darkness-fear-and-loathing-in-the-congo/id1537788786?i=1000686715384&uo=4",
-      "applePodcastsKind": "episode",
+      "applePodcasts": "https://podcasts.apple.com/us/search?term=The%20Rest%20Is%20History%20Heart%20of%20Darkness%3A%20Fear%20and%20Loathing%20in%20the%20Congo",
+      "applePodcastsKind": "search",
       "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20Heart%20of%20Darkness%3A%20Fear%20and%20Loathing%20in%20the%20Congo",
       "youtubeKind": "search",
       "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT5482142786.mp3?updated=1784112568",
       "matchEvidence": {
         "pocketCasts": "exact audio enclosure URL",
         "spotify": "unique normalized title in official Goalhanger show catalogue",
-        "applePodcasts": "exact audio enclosure URL"
+        "applePodcasts": null
       }
     },
     {
@@ -3475,15 +3508,15 @@
       "pocketCastsKind": "episode",
       "spotify": "https://open.spotify.com/episode/094ai6Bn1vSIk1cicJJoZd?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=4660919b-724e-4328-8e74-7407931d33ee",
       "spotifyKind": "episode",
-      "applePodcasts": "https://podcasts.apple.com/us/podcast/horror-in-the-congo-a-conspiracy-unmasked-part-3/id1537788786?i=1000686714838&uo=4",
-      "applePodcastsKind": "episode",
+      "applePodcasts": "https://podcasts.apple.com/us/search?term=The%20Rest%20Is%20History%20Horror%20in%20the%20Congo%3A%20A%20Conspiracy%20Unmasked%20%28Part%203%29",
+      "applePodcastsKind": "search",
       "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20Horror%20in%20the%20Congo%3A%20A%20Conspiracy%20Unmasked%20%28Part%203%29",
       "youtubeKind": "search",
       "audio": "https://pdst.fm/e/traffic.megaphone.fm/GLT5172130471.mp3?updated=1739557159",
       "matchEvidence": {
         "pocketCasts": "exact audio enclosure URL",
         "spotify": "unique normalized title in official Goalhanger show catalogue",
-        "applePodcasts": "exact audio enclosure URL"
+        "applePodcasts": null
       }
     },
     {
