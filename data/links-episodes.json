@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T22:14:56.979039+00:00",
+  "generatedAt": "2026-12-19T12:14:09.547662+00:00",
   "coverage": {
-    "feedEpisodes": 749,
-    "pocketCastsDirect": 749,
+    "feedEpisodes": 751,
+    "pocketCastsDirect": 751,
     "spotifyDirect": 746,
-    "appleDirect": 188,
-    "appleSearch": 561,
-    "youtubeSearch": 749
+    "appleDirect": 185,
+    "appleSearch": 566,
+    "youtubeSearch": 751
   },
   "sources": {
     "pocketCasts": "https://podcast-api.pocketcasts.com/mobile/show_notes/full/c507d410-fd89-0138-4167-0acc26574db2",
@@ -25,12 +25,50 @@
   "unmatched": {
     "pocketCasts": [],
     "spotify": [
+      "732. Watergate: Nixon’s Downfall (Part 4)",
+      "731. Watergate: The Cover-Up Unravels (Part 3)",
       "730. Watergate: The Most Disastrous Burglary In History (Part 2)",
       "The Vietnam War: How America Walked Into Disaster (Part 1)",
       "729. Watergate: The Rise of Richard Nixon (Part 1)"
     ]
   },
   "episodes": [
+    {
+      "guid": "b1aaa8ee-f95b-11f1-bb8f-3fe049b480b6",
+      "title": "732. Watergate: Nixon’s Downfall (Part 4)",
+      "pocketCasts": "https://pca.st/episode/485f56aa-3a0f-4de6-ad0a-ad92d490437d",
+      "pocketCastsKind": "episode",
+      "spotify": "https://open.spotify.com/search/The%20Rest%20Is%20History%20Watergate%3A%20Nixon%E2%80%99s%20Downfall%20%28Part%204%29",
+      "spotifyKind": "search",
+      "applePodcasts": "https://podcasts.apple.com/us/podcast/watergate-nixons-downfall-part-4/id1537788786?i=1000805498386&uo=4",
+      "applePodcastsKind": "episode",
+      "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20Watergate%3A%20Nixon%E2%80%99s%20Downfall%20%28Part%204%29",
+      "youtubeKind": "search",
+      "audio": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT4488124212.mp3",
+      "matchEvidence": {
+        "pocketCasts": "exact audio enclosure URL",
+        "spotify": null,
+        "applePodcasts": "exact audio enclosure URL"
+      }
+    },
+    {
+      "guid": "a64c880a-f55a-11f1-ad9f-7f3cdb3d2784",
+      "title": "731. Watergate: The Cover-Up Unravels (Part 3)",
+      "pocketCasts": "https://pca.st/episode/d5a2dc7d-01b2-435e-83c5-720a01a4affa",
+      "pocketCastsKind": "episode",
+      "spotify": "https://open.spotify.com/search/The%20Rest%20Is%20History%20Watergate%3A%20The%20Cover-Up%20Unravels%20%28Part%203%29",
+      "spotifyKind": "search",
+      "applePodcasts": "https://podcasts.apple.com/us/podcast/watergate-the-cover-up-unravels-part-3/id1537788786?i=1000805495548&uo=4",
+      "applePodcastsKind": "episode",
+      "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20Watergate%3A%20The%20Cover-Up%20Unravels%20%28Part%203%29",
+      "youtubeKind": "search",
+      "audio": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT3453232614.mp3",
+      "matchEvidence": {
+        "pocketCasts": "exact audio enclosure URL",
+        "spotify": null,
+        "applePodcasts": "exact audio enclosure URL"
+      }
+    },
     {
       "guid": "95aaa578-f3bf-11f1-8068-271cdb5b905a",
       "title": "730. Watergate: The Most Disastrous Burglary In History (Part 2)",
@@ -3332,15 +3370,15 @@
       "pocketCastsKind": "episode",
       "spotify": "https://open.spotify.com/episode/23Wu5RajffVqCn3lG36kzs?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=f6c1d88b-3073-493a-be61-a2e8623eea90",
       "spotifyKind": "episode",
-      "applePodcasts": "https://podcasts.apple.com/us/podcast/the-last-viking-warrior-of-the-new-rome-part-2/id1537788786?i=1000700734947&uo=4",
-      "applePodcastsKind": "episode",
+      "applePodcasts": "https://podcasts.apple.com/us/search?term=The%20Rest%20Is%20History%20The%20Last%20Viking%3A%20Warrior%20of%20the%20New%20Rome%20%28Part%202%29",
+      "applePodcastsKind": "search",
       "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20The%20Last%20Viking%3A%20Warrior%20of%20the%20New%20Rome%20%28Part%202%29",
       "youtubeKind": "search",
       "audio": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT5802152245.mp3?updated=1743594277",
       "matchEvidence": {
         "pocketCasts": "exact audio enclosure URL",
         "spotify": "unique normalized title in official Goalhanger show catalogue",
-        "applePodcasts": "exact audio enclosure URL"
+        "applePodcasts": null
       }
     },
     {
@@ -3350,15 +3388,15 @@
       "pocketCastsKind": "episode",
       "spotify": "https://open.spotify.com/episode/7a8cLEoUWnYBW8d7kh4WzA?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=f6c1d88b-3073-493a-be61-a2e8623eea90",
       "spotifyKind": "episode",
-      "applePodcasts": "https://podcasts.apple.com/us/podcast/the-last-viking-the-saga-of-harald-hardrada-part-1/id1537788786?i=1000700734065&uo=4",
-      "applePodcastsKind": "episode",
+      "applePodcasts": "https://podcasts.apple.com/us/search?term=The%20Rest%20Is%20History%20The%20Last%20Viking%3A%20The%20Saga%20of%20Harald%20Hardrada%20%28Part%201%29",
+      "applePodcastsKind": "search",
       "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20The%20Last%20Viking%3A%20The%20Saga%20of%20Harald%20Hardrada%20%28Part%201%29",
       "youtubeKind": "search",
       "audio": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT8286135160.mp3?updated=1743514879",
       "matchEvidence": {
         "pocketCasts": "exact audio enclosure URL",
         "spotify": "unique normalized title in official Goalhanger show catalogue",
-        "applePodcasts": "exact audio enclosure URL"
+        "applePodcasts": null
       }
     },
     {
@@ -3368,15 +3406,15 @@
       "pocketCastsKind": "episode",
       "spotify": "https://open.spotify.com/episode/5PrJWEVYkTNu00vEYcnvsS?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=f6c1d88b-3073-493a-be61-a2e8623eea90",
       "spotifyKind": "episode",
-      "applePodcasts": "https://podcasts.apple.com/us/podcast/the-road-to-1066-countdown-to-conquest-part-4/id1537788786?i=1000699159723&uo=4",
-      "applePodcastsKind": "episode",
+      "applePodcasts": "https://podcasts.apple.com/us/search?term=The%20Rest%20Is%20History%20The%20Road%20to%201066%3A%20Countdown%20to%20Conquest%20%28Part%204%29",
+      "applePodcastsKind": "search",
       "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20The%20Road%20to%201066%3A%20Countdown%20to%20Conquest%20%28Part%204%29",
       "youtubeKind": "search",
       "audio": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT9351236299.mp3?updated=1743507297",
       "matchEvidence": {
         "pocketCasts": "exact audio enclosure URL",
         "spotify": "unique normalized title in official Goalhanger show catalogue",
-        "applePodcasts": "exact audio enclosure URL"
+        "applePodcasts": null
       }
     },
     {
@@ -3386,15 +3424,15 @@
       "pocketCastsKind": "episode",
       "spotify": "https://open.spotify.com/episode/4Vx7N0F8q8RET6jbVzm6lX?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=f6c1d88b-3073-493a-be61-a2e8623eea90",
       "spotifyKind": "episode",
-      "applePodcasts": "https://podcasts.apple.com/us/podcast/the-road-to-1066-rise-of-the-normans-part-3/id1537788786?i=1000699475160&uo=4",
-      "applePodcastsKind": "episode",
+      "applePodcasts": "https://podcasts.apple.com/us/search?term=The%20Rest%20Is%20History%20The%20Road%20to%201066%3A%20Rise%20of%20the%20Normans%20%28Part%203%29",
+      "applePodcastsKind": "search",
       "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20The%20Road%20to%201066%3A%20Rise%20of%20the%20Normans%20%28Part%203%29",
       "youtubeKind": "search",
       "audio": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT9316865693.mp3?updated=1742557768",
       "matchEvidence": {
         "pocketCasts": "exact audio enclosure URL",
         "spotify": "unique normalized title in official Goalhanger show catalogue",
-        "applePodcasts": "exact audio enclosure URL"
+        "applePodcasts": null
       }
     },
     {
@@ -3404,15 +3442,15 @@
       "pocketCastsKind": "episode",
       "spotify": "https://open.spotify.com/episode/1v5Iq3ySnmsdpRmLjaWF1j?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=f6c1d88b-3073-493a-be61-a2e8623eea90",
       "spotifyKind": "episode",
-      "applePodcasts": "https://podcasts.apple.com/us/podcast/the-road-to-1066-revenge-of-the-vikings-part-2/id1537788786?i=1000699158529&uo=4",
-      "applePodcastsKind": "episode",
+      "applePodcasts": "https://podcasts.apple.com/us/search?term=The%20Rest%20Is%20History%20The%20Road%20to%201066%3A%20Revenge%20of%20the%20Vikings%20%28Part%202%29",
+      "applePodcastsKind": "search",
       "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20The%20Road%20to%201066%3A%20Revenge%20of%20the%20Vikings%20%28Part%202%29",
       "youtubeKind": "search",
       "audio": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT2312975985.mp3?updated=1742408238",
       "matchEvidence": {
         "pocketCasts": "exact audio enclosure URL",
         "spotify": "unique normalized title in official Goalhanger show catalogue",
-        "applePodcasts": "exact audio enclosure URL"
+        "applePodcasts": null
       }
     },
     {
