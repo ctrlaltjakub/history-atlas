@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T12:14:09.547662+00:00",
+  "generatedAt": "2026-12-26T13:09:00.594647+00:00",
   "coverage": {
-    "feedEpisodes": 751,
-    "pocketCastsDirect": 751,
+    "feedEpisodes": 753,
+    "pocketCastsDirect": 753,
     "spotifyDirect": 746,
-    "appleDirect": 185,
+    "appleDirect": 187,
     "appleSearch": 566,
-    "youtubeSearch": 751
+    "youtubeSearch": 753
   },
   "sources": {
     "pocketCasts": "https://podcast-api.pocketcasts.com/mobile/show_notes/full/c507d410-fd89-0138-4167-0acc26574db2",
@@ -25,6 +25,8 @@
   "unmatched": {
     "pocketCasts": [],
     "spotify": [
+      "734. Dickens: The Story That Made Christmas (Part 2)",
+      "733. Dickens: How He Became Britain’s Greatest Writer (Part 1)",
       "732. Watergate: Nixon’s Downfall (Part 4)",
       "731. Watergate: The Cover-Up Unravels (Part 3)",
       "730. Watergate: The Most Disastrous Burglary In History (Part 2)",
@@ -33,6 +35,42 @@
     ]
   },
   "episodes": [
+    {
+      "guid": "586b56bc-fa2c-11f1-a09c-1b308880c378",
+      "title": "734. Dickens: The Story That Made Christmas (Part 2)",
+      "pocketCasts": "https://pca.st/episode/fc100fc7-f190-46e9-aef5-82b5ec27a2e3",
+      "pocketCastsKind": "episode",
+      "spotify": "https://open.spotify.com/search/The%20Rest%20Is%20History%20Dickens%3A%20The%20Story%20That%20Made%20Christmas%20%28Part%202%29",
+      "spotifyKind": "search",
+      "applePodcasts": "https://podcasts.apple.com/us/podcast/dickens-the-story-that-made-christmas-part-2/id1537788786?i=1000806160723&uo=4",
+      "applePodcastsKind": "episode",
+      "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20Dickens%3A%20The%20Story%20That%20Made%20Christmas%20%28Part%202%29",
+      "youtubeKind": "search",
+      "audio": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT5324485815.mp3",
+      "matchEvidence": {
+        "pocketCasts": "exact audio enclosure URL",
+        "spotify": null,
+        "applePodcasts": "exact audio enclosure URL"
+      }
+    },
+    {
+      "guid": "94113f4e-fa20-11f1-a7fd-b3b836d3460c",
+      "title": "733. Dickens: How He Became Britain’s Greatest Writer (Part 1)",
+      "pocketCasts": "https://pca.st/episode/a8479f57-5e43-4c4c-b75b-9e3944deed8d",
+      "pocketCastsKind": "episode",
+      "spotify": "https://open.spotify.com/search/The%20Rest%20Is%20History%20Dickens%3A%20How%20He%20Became%20Britain%E2%80%99s%20Greatest%20Writer%20%28Part%201%29",
+      "spotifyKind": "search",
+      "applePodcasts": "https://podcasts.apple.com/us/podcast/dickens-how-he-became-britains-greatest-writer-part-1/id1537788786?i=1000806160411&uo=4",
+      "applePodcastsKind": "episode",
+      "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20Dickens%3A%20How%20He%20Became%20Britain%E2%80%99s%20Greatest%20Writer%20%28Part%201%29",
+      "youtubeKind": "search",
+      "audio": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT7965241801.mp3",
+      "matchEvidence": {
+        "pocketCasts": "exact audio enclosure URL",
+        "spotify": null,
+        "applePodcasts": "exact audio enclosure URL"
+      }
+    },
     {
       "guid": "b1aaa8ee-f95b-11f1-bb8f-3fe049b480b6",
       "title": "732. Watergate: Nixon’s Downfall (Part 4)",
