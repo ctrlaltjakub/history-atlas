@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-12-04",
+  "reviewedAt": "2026-12-28",
   "method": "Explicit editorial choices for every release series and standalone episode in the public-feed snapshot. Read the publisher summaries and existing reviewed coverage, then choose the start of the central conflict or phase, a defining moment of public influence or a focal event/work. Early-life arcs stay in their own period. Broad continuous subjects may use an explicitly explained representative milestone; no arithmetic midpoint is used. Mythic, unrelated cross-era and broad place collections without a defensible single focal year remain off the timeline. The year is a browsing position, not the full duration.",
   "evidenceFiles": [
     "data/base-episodes.json",
@@ -3551,6 +3551,44 @@
         "https://www.si.edu/collections/snapshot/berezovka-woolly-mammoth-flesh-jar",
         "https://www.nature.com/articles/362337a0",
         "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html"
+      ]
+    },
+    "series:watergate-2026": {
+      "title": "Watergate (2026)",
+      "year": 1972,
+      "approximate": false,
+      "rule": "event-start",
+      "reason": "The June 1972 Watergate break-in begins the scandal. Nixon’s earlier career explains how he got there, and his resignation in 1974 concludes it.",
+      "sources": [
+        "https://therestishistory.com/series/watergate",
+        "https://archive.therestishistory.com/catalog/series/Watergate%20%282026%29",
+        "https://www.archives.gov/education/lessons/watergate-constitution/chronology.html"
+      ]
+    },
+    "series:dickens": {
+      "title": "Dickens",
+      "year": 1836,
+      "approximate": false,
+      "rule": "work",
+      "reason": "The first instalment of The Pickwick Papers in 1836 marks Dickens’s breakthrough as a novelist. The series follows his early life, his books and their influence.",
+      "sources": [
+        "https://therestishistory.com/series/dickens",
+        "https://www.collections.dickensmuseum.com/object--lib-6030",
+        "https://www.collections.dickensmuseum.com/object--lib-5172",
+        "https://dickensmuseum.com/blogs/explore/a-christmas-carol-synopsis"
+      ]
+    },
+    "d036338a-f313-11f1-98c1-339a07bf34d2": {
+      "title": "The Vietnam War: How America Walked Into Disaster (Part 1)",
+      "year": 1954,
+      "approximate": false,
+      "rule": "episode-focus",
+      "reason": "The French defeat at Điện Biên Phủ in 1954 anchors this episode on the roots of U.S. involvement. The story begins in 1945 and follows Nixon through the 1968 campaign. This is the only part in the public feed as of 28 December 2026.",
+      "sources": [
+        "https://therestishistory.com/episodes/how-america-walked-into-disaster-part-1",
+        "https://archive.therestishistory.com/catalog/episode/1054",
+        "https://history.state.gov/milestones/1953-1960/dien-bien-phu",
+        "https://visit.archives.gov/whats-on/explore-exhibits/episode-8-nixons-campaign-promise"
       ]
     }
   }

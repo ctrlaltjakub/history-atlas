@@ -1,5 +1,5 @@
 {
-  "scope": "Numbered episodes 351–728, with new releases reviewed through 4 December 2026.",
+  "scope": "Numbered episodes 351–735, with new releases reviewed through 28 December 2026.",
   "method": "Read each episode title and its available RSS description. Use the historical subject's event date, life dates or a bounded narrative period, never the release date. Official archive summaries supplement missing descriptions for the newer episodes. The c. prefix marks deliberately approximate coverage. A single region denotes the central historical setting, while transregional journeys use Across the world. Mythic events and all-era conversations remain off the timeline.",
   "sourceFiles": ["research-late.json", "official-episodes.json"],
   "externalChecks": [
@@ -23,7 +23,16 @@
     {"episodes": [727], "url": "https://www.si.edu/collections/snapshot/berezovka-woolly-mammoth-flesh-jar", "purpose": "Pfizenmayer and the 1901 Berezovka mammoth excavation."},
     {"episodes": [727], "url": "https://www.r-arcticnet.sr.unh.edu/Points/P5902.html", "purpose": "Representative river location, not the exact excavation site."},
     {"episodes": [727], "url": "https://www.nature.com/articles/362337a0", "purpose": "Radiocarbon dates for mammoth survival on Wrangel Island, long after the end of the last Ice Age."},
-    {"episodes": [728], "url": "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html", "purpose": "Mauritius was the dodo’s native range; accounts begin in 1598 and the exact extinction date is uncertain."}
+    {"episodes": [728], "url": "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html", "purpose": "Mauritius was the dodo’s native range; accounts begin in 1598 and the exact extinction date is uncertain."},
+    {"episodes": [729], "url": "https://www.nixonlibrary.gov/president-richard-nixon", "purpose": "Nixon’s early life and career leading up to his presidency and the Watergate scandal."},
+    {"episodes": [729, 730, 731, 732], "url": "https://www.archives.gov/education/lessons/watergate-constitution/chronology.html", "purpose": "Watergate break-in, investigations, and Nixon’s resignation."},
+    {"episodes": [733], "url": "https://www.collections.dickensmuseum.com/object--lib-6030", "purpose": "The Pickwick Papers began its monthly run in March 1836."},
+    {"episodes": [733], "url": "https://archive.therestishistory.com/catalog/episode/1059", "purpose": "Dickens’s childhood, literary breakthrough and 1842 U.S. visit."},
+    {"episodes": [734], "url": "https://dickensmuseum.com/blogs/explore/a-christmas-carol-synopsis", "purpose": "Composition and publication of A Christmas Carol in 1843."},
+    {"episodes": [735], "url": "https://archive.therestishistory.com/catalog/episode/1057", "purpose": "Historical workhouse context and the 1840 inquest discussed in the episode."},
+    {"episodes": [735], "url": "https://www.collections.dickensmuseum.com/object--lib-5172", "purpose": "Oliver Twist began serial publication in 1837."},
+    {"episodes": ["The Vietnam War: How America Walked Into Disaster (Part 1)"], "url": "https://history.state.gov/milestones/1953-1960/dien-bien-phu", "purpose": "The French defeat at Điện Biên Phủ and subsequent partition in 1954."},
+    {"episodes": ["The Vietnam War: How America Walked Into Disaster (Part 1)"], "url": "https://visit.archives.gov/whats-on/explore-exhibits/episode-8-nixons-campaign-promise", "purpose": "Nixon’s 1968 campaign and involvement in Vietnam peace talks."}
   ],
   "cautions": [
     "These are editorial subject ranges based on catalogue material, not a transcript-level audit of every date mentioned.",

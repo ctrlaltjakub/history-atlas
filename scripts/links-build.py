@@ -27,10 +27,33 @@ APPLE_SOURCE = "https://itunes.apple.com/lookup?id=1537788786&entity=podcastEpis
 PC_FORMAT_SOURCE = "https://github.com/Automattic/pocket-casts-android/blob/main/modules/services/sharing/src/main/kotlin/au/com/shiftyjelly/pocketcasts/sharing/SharingClient.kt"
 
 
-def fetch_json(url: str, path: Path):
+def fetch_json(url: str):
     with urlopen(Request(url, headers={"User-Agent": "HistoryAtlas/1.0"}), timeout=45) as response:
-        data = json.load(response)
-    path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+        return json.load(response)
+
+
+def apple_episode_links(entries):
+    return {
+        ep["episodeUrl"]: ep["trackViewUrl"]
+        for ep in entries
+        if ep.get("collectionId") == 1537788786 and ep.get("episodeUrl") and ep.get("trackViewUrl")
+    }
+
+
+def megaphone_audio_url(url: str) -> str:
+    # These analytics redirects may change without changing the publisher's enclosure.
+    return re.sub(r"^https://pdst\.fm/e/(?:mgln\.ai/e/\d+/)?(?=traffic\.megaphone\.fm/)", "https://", url)
+
+
+def refresh_apple_lookup(path: Path):
+    # Apple's lookup only returns recent episodes. Retain previously verified links.
+    links = apple_episode_links(json.loads(path.read_text())["results"]) if path.exists() else {}
+    links.update(apple_episode_links(fetch_json(APPLE_SOURCE)["results"]))
+    results = [
+        {"collectionId": 1537788786, "episodeUrl": audio, "trackViewUrl": url}
+        for audio, url in links.items()
+    ]
+    path.write_text(json.dumps({"resultCount": len(results), "results": results}, ensure_ascii=False), encoding="utf-8")
 
 
 def normalized_title(title: str) -> str:
@@ -42,8 +65,9 @@ def main():
     parser.add_argument("--refresh", action="store_true")
     args = parser.parse_args()
     if args.refresh:
-        fetch_json(PC_SOURCE, DATA / "links-pocketcasts-api.json")
-        fetch_json(APPLE_SOURCE, DATA / "links-apple-lookup.txt")
+        pc = fetch_json(PC_SOURCE)
+        (DATA / "links-pocketcasts-api.json").write_text(json.dumps(pc, ensure_ascii=False), encoding="utf-8")
+        refresh_apple_lookup(DATA / "links-apple-lookup.txt")
 
     feed_items = ET.parse(DATA / "feed.xml").getroot().find("channel").findall("item")
     pc = json.loads((DATA / "links-pocketcasts-api.json").read_text())["podcast"]["episodes"]
@@ -59,9 +83,8 @@ def main():
             entries = json.loads(path.read_text())["results"]
         except (ValueError, KeyError):
             continue
-        for ep in entries:
-            if ep.get("collectionId") == 1537788786 and ep.get("episodeUrl") and ep.get("trackViewUrl"):
-                apple_by_audio[ep["episodeUrl"]] = ep["trackViewUrl"]
+        apple_by_audio.update(apple_episode_links(entries))
+    apple_by_publisher_audio = {megaphone_audio_url(audio): url for audio, url in apple_by_audio.items()}
 
     result = []
     missing_pc, missing_spotify = [], []
@@ -72,6 +95,11 @@ def main():
         sp_matches = spotify_by_title[normalized_title(title)]
         sp_match = sp_matches[0] if len(sp_matches) == 1 else None
         apple_url = apple_by_audio.get(audio)
+        apple_evidence = "exact audio enclosure URL" if apple_url else None
+        if not apple_url:
+            apple_url = apple_by_publisher_audio.get(megaphone_audio_url(audio))
+            if apple_url:
+                apple_evidence = "same Megaphone enclosure behind a known analytics redirect"
         search = "The Rest Is History " + re.sub(r"^\d+[.:]\s*", "", title)
         if not pc_match:
             missing_pc.append(title)
@@ -92,7 +120,7 @@ def main():
             "matchEvidence": {
                 "pocketCasts": "exact audio enclosure URL" if pc_match else None,
                 "spotify": "unique normalized title in official Goalhanger show catalogue" if sp_match else None,
-                "applePodcasts": "exact audio enclosure URL" if apple_url else None,
+                "applePodcasts": apple_evidence,
             },
         })
 

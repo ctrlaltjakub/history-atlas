@@ -1792,5 +1792,69 @@
     ],
     "label": "Mauritius",
     "note": "An island-level marker for the dodo’s known native habitat. The episode also covers how the extinct bird was understood in Victorian Britain."
+  },
+  "48f1b3b8-efda-11f1-a712-af92d133324f": {
+    "coordinates": [
+      -77.0542,
+      38.8989
+    ],
+    "label": "Watergate complex, Washington, D.C.",
+    "note": "The Democratic National Committee offices targeted by Nixon’s re-election campaign. The earlier parts of his life span several other locations."
+  },
+  "95aaa578-f3bf-11f1-8068-271cdb5b905a": {
+    "coordinates": [
+      -77.0542,
+      38.8989
+    ],
+    "label": "Watergate complex, Washington, D.C.",
+    "note": "Site of the June 1972 break-in and arrests that set the investigation in motion."
+  },
+  "a64c880a-f55a-11f1-ad9f-7f3cdb3d2784": {
+    "coordinates": [
+      -77.0365,
+      38.8977
+    ],
+    "label": "White House, Washington, D.C.",
+    "note": "The centre of the administration shaken by revelations about the Watergate cover-up."
+  },
+  "b1aaa8ee-f95b-11f1-bb8f-3fe049b480b6": {
+    "coordinates": [
+      -77.0365,
+      38.8977
+    ],
+    "label": "White House, Washington, D.C.",
+    "note": "Nixon announced his resignation from the Oval Office on 8 August 1974."
+  },
+  "d036338a-f313-11f1-98c1-339a07bf34d2": {
+    "coordinates": [
+      103.0152,
+      21.3807
+    ],
+    "label": "Điện Biên Phủ, Vietnam",
+    "note": "Approximate location of the 1954 battlefield discussed in the episode. The story also follows U.S. politics and diplomacy."
+  },
+  "94113f4e-fa20-11f1-a7fd-b3b836d3460c": {
+    "coordinates": [
+      -0.1169,
+      51.5239
+    ],
+    "label": "48 Doughty Street, London",
+    "note": "Dickens lived here from 1837 to 1839, when his early books were making him famous. The house is now the Charles Dickens Museum."
+  },
+  "586b56bc-fa2c-11f1-a09c-1b308880c378": {
+    "coordinates": [
+      -0.1514,
+      51.5225
+    ],
+    "label": "Former Devonshire Terrace, London",
+    "note": "Approximate site of Dickens’s Marylebone home when he wrote A Christmas Carol in 1843."
+  },
+  "d5abb8ec-fa2c-11f1-9aef-7b98f0ae6a2d": {
+    "coordinates": [
+      -0.1383,
+      51.5204
+    ],
+    "label": "Cleveland Street workhouse, London",
+    "note": "A surviving workhouse discussed as a possible source for Oliver Twist."
   }
 }

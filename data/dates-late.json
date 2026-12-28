@@ -3022,5 +3022,69 @@
     "dateLabel": "1598 to the late 19th century",
     "category": null,
     "note": "Dutch accounts from 1598, the dodo’s extinction sometime after its last reliable 17th-century sightings, and Victorian debates about extinction and evolution. The end of the range is approximate."
+  },
+  "48f1b3b8-efda-11f1-a712-af92d133324f": {
+    "start": 1913,
+    "end": 1972,
+    "region": "Americas",
+    "dateLabel": "1913–1972",
+    "category": null,
+    "note": "Nixon’s early life and rise to the presidency, followed by the surveillance and campaign schemes that led to the Watergate break-in."
+  },
+  "95aaa578-f3bf-11f1-8068-271cdb5b905a": {
+    "start": 1972,
+    "end": 1973,
+    "region": "Americas",
+    "dateLabel": "1972–1973",
+    "category": null,
+    "note": "The June 1972 arrests, the cover-up and Nixon’s re-election, through James McCord’s letter to Judge John Sirica in March 1973."
+  },
+  "a64c880a-f55a-11f1-ad9f-7f3cdb3d2784": {
+    "start": 1973,
+    "end": 1973,
+    "region": "Americas",
+    "dateLabel": "1973",
+    "category": null,
+    "note": "The cover-up unravels in 1973 as John Dean cooperates with investigators and senior officials leave the administration."
+  },
+  "b1aaa8ee-f95b-11f1-bb8f-3fe049b480b6": {
+    "start": 1973,
+    "end": 1974,
+    "region": "Americas",
+    "dateLabel": "1973–1974",
+    "category": null,
+    "note": "The Senate hearings, White House tapes and pressure on Nixon that culminated in his August 1974 resignation. The episode also touches on Ford’s pardon."
+  },
+  "d036338a-f313-11f1-98c1-339a07bf34d2": {
+    "start": 1945,
+    "end": 1968,
+    "region": "Asia",
+    "dateLabel": "1945–1968",
+    "category": null,
+    "note": "From Vietnam’s declaration of independence and the First Indochina War to Nixon’s 1968 campaign and the peace talks. Nixon’s Pacific service provides earlier background."
+  },
+  "94113f4e-fa20-11f1-a7fd-b3b836d3460c": {
+    "start": 1812,
+    "end": 1842,
+    "region": "Britain & Ireland",
+    "dateLabel": "1812–1842",
+    "category": null,
+    "note": "Dickens’s childhood, early careers and rise as a novelist, through his first American tour in 1842."
+  },
+  "586b56bc-fa2c-11f1-a09c-1b308880c378": {
+    "start": 1843,
+    "end": 1843,
+    "region": "Britain & Ireland",
+    "dateLabel": "1843",
+    "category": null,
+    "note": "Dickens writes and publishes A Christmas Carol in 1843. His childhood and older Christmas customs help explain the story."
+  },
+  "d5abb8ec-fa2c-11f1-9aef-7b98f0ae6a2d": {
+    "start": 1832,
+    "end": 1840,
+    "region": "Britain & Ireland",
+    "dateLabel": "1832–1840",
+    "category": null,
+    "note": "Oliver Twist and the world of the workhouse, from the 1832 Anatomy Act and 1834 Poor Law to the 1840 inquest on which Dickens served as a juror."
   }
 }

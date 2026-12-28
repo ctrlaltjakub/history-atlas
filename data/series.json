@@ -1762,6 +1762,29 @@
       ],
       "sourceUrl": "https://therestishistory.com/series/age-of-extinction",
       "note": "The publisher lists the mammoth and dodo episodes together as Parts 1 and 2. Public-feed release order checked 4 December 2026."
+    },
+    {
+      "id": "watergate-2026",
+      "title": "Watergate (2026)",
+      "episodeIds": [
+        "48f1b3b8-efda-11f1-a712-af92d133324f",
+        "95aaa578-f3bf-11f1-8068-271cdb5b905a",
+        "a64c880a-f55a-11f1-ad9f-7f3cdb3d2784",
+        "b1aaa8ee-f95b-11f1-bb8f-3fe049b480b6"
+      ],
+      "sourceUrl": "https://archive.therestishistory.com/catalog/series/Watergate%20%282026%29",
+      "note": "The publisher and official archive list this as a separate four-part series from the 2021 Watergate run. Public-feed release order checked 28 December 2026."
+    },
+    {
+      "id": "dickens",
+      "title": "Dickens",
+      "episodeIds": [
+        "94113f4e-fa20-11f1-a7fd-b3b836d3460c",
+        "586b56bc-fa2c-11f1-a09c-1b308880c378",
+        "d5abb8ec-fa2c-11f1-9aef-7b98f0ae6a2d"
+      ],
+      "sourceUrl": "https://therestishistory.com/series/dickens",
+      "note": "Parts 1–3 were present in the public RSS feed on 28 December 2026. The publisher lists additional instalments that can be added as they enter the public feed."
     }
   ]
 }
