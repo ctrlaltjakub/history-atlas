@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T09:36:44.692164+00:00",
+  "generatedAt": "2027-01-02T13:46:26.538291+00:00",
   "coverage": {
-    "feedEpisodes": 754,
-    "pocketCastsDirect": 754,
+    "feedEpisodes": 756,
+    "pocketCastsDirect": 756,
     "spotifyDirect": 754,
-    "appleDirect": 227,
+    "appleDirect": 229,
     "appleSearch": 527,
-    "youtubeSearch": 754
+    "youtubeSearch": 756
   },
   "sources": {
     "pocketCasts": "https://podcast-api.pocketcasts.com/mobile/show_notes/full/c507d410-fd89-0138-4167-0acc26574db2",
@@ -24,9 +24,48 @@
   ],
   "unmatched": {
     "pocketCasts": [],
-    "spotify": []
+    "spotify": [
+      "736. Dickens: Sex and A Secret Scandal (Part 4)",
+      "ARCHIVE: Cuba, America, and JFK"
+    ]
   },
   "episodes": [
+    {
+      "guid": "60e3b4e6-fa2d-11f1-a2f8-57c60b433013",
+      "title": "736. Dickens: Sex and A Secret Scandal (Part 4)",
+      "pocketCasts": "https://pca.st/episode/9dd872f6-97b3-4a46-8c0a-a8a40643545e",
+      "pocketCastsKind": "episode",
+      "spotify": "https://open.spotify.com/search/The%20Rest%20Is%20History%20Dickens%3A%20Sex%20and%20A%20Secret%20Scandal%20%28Part%204%29",
+      "spotifyKind": "search",
+      "applePodcasts": "https://podcasts.apple.com/us/podcast/dickens-sex-and-a-secret-scandal-part-4/id1537788786?i=1000806215891&uo=4",
+      "applePodcastsKind": "episode",
+      "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20Dickens%3A%20Sex%20and%20A%20Secret%20Scandal%20%28Part%204%29",
+      "youtubeKind": "search",
+      "audio": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT8693125244.mp3",
+      "matchEvidence": {
+        "pocketCasts": "exact audio enclosure URL",
+        "spotify": null,
+        "applePodcasts": "exact audio enclosure URL"
+      }
+    },
+    {
+      "guid": "ad6bb95a-02c8-11f2-9d72-3f11f44098ed",
+      "title": "ARCHIVE: Cuba, America, and JFK",
+      "pocketCasts": "https://pca.st/episode/8503e7b2-358d-40c3-a1b6-2f1dbad2ce27",
+      "pocketCastsKind": "episode",
+      "spotify": "https://open.spotify.com/search/The%20Rest%20Is%20History%20ARCHIVE%3A%20Cuba%2C%20America%2C%20and%20JFK",
+      "spotifyKind": "search",
+      "applePodcasts": "https://podcasts.apple.com/us/podcast/archive-cuba-america-and-jfk/id1537788786?i=1000809787344&uo=4",
+      "applePodcastsKind": "episode",
+      "youtube": "https://www.youtube.com/results?search_query=The%20Rest%20Is%20History%20ARCHIVE%3A%20Cuba%2C%20America%2C%20and%20JFK",
+      "youtubeKind": "search",
+      "audio": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT8031745521.mp3",
+      "matchEvidence": {
+        "pocketCasts": "exact audio enclosure URL",
+        "spotify": null,
+        "applePodcasts": "exact audio enclosure URL"
+      }
+    },
     {
       "guid": "d5abb8ec-fa2c-11f1-9aef-7b98f0ae6a2d",
       "title": "735. Dickens: How Oliver Twist Shaped The Way Britain Sees The Poor (Part 3)",
